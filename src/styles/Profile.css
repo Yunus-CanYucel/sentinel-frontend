@@ -1,0 +1,15 @@
+.profile {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    text-align: right;
+}
+.profile h3 {
+    margin: 0;
+}
+.profile p {
+    margin: 5px 0;
+}
+.profile button {
+    margin-top: 10px;
+}
