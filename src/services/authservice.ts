@@ -14,7 +14,7 @@ const testUser: AuthUser = {
 };
 // Get security token from backend
 const getSecToken = async () => {
-    const response = await fetch(`${API_BASE}/csrf`, {
+    const response = await fetch(`${API_BASE}/api/csrf`, {
         credentials: "include"
     });
 
